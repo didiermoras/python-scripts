@@ -18,8 +18,5 @@ for puerto in range(1, 1025):
 
 print("\nEscaneo completo.")
 
-## Pruébalo primero en ti mismo
-
 #Cuando te pida IP escribe:
-#```
 #127.0.0.1
